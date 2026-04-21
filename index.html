@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mody University</title>
+    <title>Join the B.Sc. AI Animation & VFX at Mody Institute Of Science And Technology Today</title>
 
     <meta name="description"
-        content="A future-focused course that combines Artificial Intelligence with Animation, VFX, AR/VR, and Multimedia. It helps students build creative and technical skills for the fast-growing digital and AVGC industry.">
+        content="Pursue B.Sc AI Animation & VFX at Mody Institute Of Science And Technology. Learn creative storytelling, AI tools, and real projects to build a bright and fulfilling career ahead.">
     <meta name="robots" content="noindex, follow" />
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
@@ -19,9 +19,9 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
-
-
     <link rel="shortcut icon" href="assets/img/favicon.webp" type="image/x-icon">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 </head>
 
 <body>
@@ -33,17 +33,18 @@
 
     </section>
     <!-- HERO SECTION START -->
-    <section class="header" id="mainHeader">
+    <section class="header" id="mainHeader" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100"
+        data-aos-offset="100">
         <div class="container">
             <div class="row align-items-center">
 
                 <div class="col-lg-10 col-md-10 col-7">
-                    <img src="assets/img/logo.webp" alt="Jagadguru Kripalu University" class="logo" width="130px">
+                    <img src="assets/img/logo.webp" alt="Mody Institute Of Science And Technology" class="logo" width="130px">
                 </div>
 
                 <div class="col-lg-2 col-md-2 col-5 text-end">
                     <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal">
-                        <span class="button-content">Enquire Now</span>
+                        <span class="button-content">Enrol Now</span>
                     </button>
                 </div>
 
@@ -55,7 +56,8 @@
         <div class="container hero-container">
             <div class="row align-items-center">
                 <div class="col-lg-7 col-md-7 col-12">
-                    <div class="hero-content fade-in-up">
+                    <div class="hero-content" data-aos="fade-right" data-aos-duration="800" data-aos-delay="1000"
+                        data-aos-offset="100">
                         <!-- <span class="badge">8 Semesters (4 Years) as per NEP Guidelines</span> -->
                         <h1 class="hero-title">
                             B.Sc AI <br>
@@ -63,25 +65,37 @@
                         </h1>
 
                         <p class="hero-subtitle">
-                            Step into the world of creativity and technology with our Bachelor in Design in Animation &
-                            VFX
-                            with
-                            AI. This program is designed to help students build strong skills in animation, visual
-                            effects,
-                            and
-                            modern AI-powered design tools.
+                           Get ready to immerse yourself in an imaginative world with a blend of knowledge.
+                           At the B.Sc Artificial Intelligence Animation & Visual Effects program from Mody Institute Of Science And Technology, make your imagination come alive in amazing visuals!
+
                         </p>
+                      <div>
+                        <ul class="custom-list">
+                            <li>Create</li>
+                            <li>Innovate</li>
+                            <li>Animate</li>
+                            <li>Transform</li>
+                        </ul>
+                    </div>
                         <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal">
-                            <span class="button-content">Book A Free Counselling</span>
+                            <span class="button-content">Enrol Now</span>
                         </button>
 
 
                     </div>
+                    <div class="hitectop">
+
+                            <h5 class="text-white">
+                                Industry Partner
+                            </h5>
+                            <img src="assets/img/hitech.jpeg" alt="hitech" width="120px" class="bg-white rounded">
+                        </div>
                 </div>
 
                 <div class="col-lg-5 col-md-5 col-12">
-                    <div class="hero-form-wrapper top-form  id=" apply">
-                        <form class="admission-form enquiryForm">
+                    <div class="hero-form-wrapper top-form" id="apply" data-aos="fade-left" data-aos-duration="800"
+                        data-aos-delay="1500" data-aos-offset="100">
+                        <form class="admission-form enquiryForm" autocomplete="off">
                             <div class="form-header">
                                 <h2>Admission Open
                                     <script>document.write(new Date().getFullYear())</script>
@@ -89,13 +103,13 @@
                                 <p>Register now to secure your seat!</p>
                             </div>
                             <div class="form-group">
-                                <input type="text" id="name" name="name" placeholder="Full Name *" required>
+                                <input type="text"  name="name" placeholder="Full Name *" required autocomplete="one-time-code">
                             </div>
                             <div class="form-group">
-                                <input type="email" id="email" name="email" placeholder="Email Address *" required>
+                                <input type="email"  name="email" placeholder="Email Address *" required autocomplete="one-time-code">
                             </div>
                             <div class="form-group">
-                                <input type="text" id="phone" name="phone" placeholder="Mobile Number *" maxlength="10"
+                                <input type="text" name="phone" placeholder="Mobile Number *" maxlength="10"
                                     pattern="[6-9]{1}[0-9]{9}" oninput="this.value = this.value.replace(/[^0-9]/g, '')"
                                     autocomplete="off" required>
                             </div>
@@ -109,14 +123,28 @@
                                 </select>
                             </div> -->
                             <div class="form-group">
-                                <input type="text" name="course" value="B.Sc AI Animation & VFX" id="course" readonly>
+                                <input type="hidden" name="course" value="B.Sc AI Animation & VFX"
+                                    readonly>
                             </div>
                             <div class="form-group">
-                                <input type="text" id="city" name="city" placeholder="City *" required>
+                                <input type="text"  name="city" placeholder="City *" required autocomplete="one-time-code">
                             </div>
-                            <button type="submit" class="btn btn-submit">Submit Application <i
+                            <div class="form-group">
+                                    <select class="form-select form-select-sm" aria-label="Small select example"
+                                         name="qualification"  autocomplete="one-time-code" required>
+                                        <option value="" selected disabled class="high">Highest qualification</option>
+                                        <option value="12th Passout in 2026" class="high">12th Passout in 2026</option>
+                                        <option value="Pursuing Graduation" class="high">Pursuing Graduation</option>
+                                    </select>
+                                </div>
+                                <div class="form-group"
+                                          autocomplete="one-time-code">
+
+                                    <textarea class="form-control" name="message"  required id="exampleFormControlTextarea1" placeholder="Message (if any)" rows="2" autocomplete="one-time-code"></textarea>
+                                </div>
+                            <button type="submit" class="btn btn-submit">Submit<i
                                     class="fas fa-arrow-right"></i></button>
-                            <p class="form-footer">By submitting, you agree to our terms and conditions.</p>
+
                         </form>
                     </div>
                 </div>
@@ -155,7 +183,7 @@
         </div>
     </section> -->
 
-    <section class="about mb">
+    <section class="about mb" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100" data-aos-offset="100">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 col-md-6 col-12 order-lg-1 order-md-1 order-2">
@@ -163,36 +191,32 @@
                         <h2>About <span class="prog">Course</span></h2>
                         <!-- <span class="badges">Eligibility: Class 12 Any Stream with Minimum 45% Marks</span> -->
                         <p class="avf">
-                            This course offers strong foundation in AI, computer science, and creative technology,
-                            enabling students to use
-                            AI tools across animation pipelines, virtual production, and advanced VFX workflows.
+                            B.Sc AI Animation & VFX from Mody Institute Of Science And Technology is not just a programme; it is an experience that will help you express yourself with all your creativity. Your imagination gets converted into stunning visuals with the help of AI animation here, making each project a source of self-expression for you.</p>
+                            <p class="avf">You not only learn but also build confidence and develop expertise as you explore your distinctive style of work.</p>
+                             <p class="avf">Any student who enrols in this course graduates as a more optimistic individual who is ready to venture into the corporate world with a bright future.
+</p>
 
-                            Industry-driven curriculum designed for the growing AVGC sector, preparing learners for
-                            careers in animation studios, OTT platforms, gaming, advertising, simulation, and immersive
-                            media.</p>
 
-                        <p>Hands-on learning with project-based modules, real-time workflows, and emerging
-                            technologies, developing future- ready creative technologists with global employability.
-                        </p>
 
                         <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal">
-                            <span class="button-content">Book A Free Counselling</span>
+                            <span class="button-content">Enrol Now</span>
                         </button>
                     </div>
                 </div>
 
                 <div class="col-lg-6 col-md-6 col-12 order-lg-2 order-md-2 order-1">
                     <div class="abt-img">
-                        <img src="assets/img/about.webp" alt="" class="img-fluid">
+                        <img src="assets/img/vfx-animation.webp" alt="" class="img-fluid">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="stats-section">
+    <section class="stats-section" >
         <div class="container">
-            <div class="row text-center">
+            <div class="row text-center" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100"
+        data-aos-offset="100">
 
                 <div class="col-lg-2 col-md-2 col-6 mb-4">
                     <div class="stat-box">
@@ -470,7 +494,8 @@
             </div>
         </div>
     </section> -->
-    <section class="mb tab-slider">
+    <section class="mb tab-slider" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100"
+        data-aos-offset="100">
         <div class="pt-3 pb-3">
             <div class="container">
                 <div>
@@ -611,55 +636,57 @@
                             <div class="course-row mx-auto">
                                 <div class="row align-items-center">
                                     <div class="col-lg-2 col-md-2 col-1"></div>
-                                    <div class="col-lg-4 col-md-4 col-12">
+                                    <div class="col-lg-4 col-md-4 col-12" data-aos="fade-up" data-aos-duration="800"
+                                        data-aos-delay="100" data-aos-offset="100">
                                         <div class="course-card">
 
                                             <div class="d-flex align-items-center mb-3">
-                                                <img src="assets/img/foursquare-check-in.png" alt="" width="25px"
-                                                    height="25px" class="me-2">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
                                                 <p class="mb-0">Design Fundamentals</p>
                                             </div>
                                             <div class="d-flex align-items-center mb-3">
-                                                <img src="assets/img/foursquare-check-in.png" alt="" width="25px"
-                                                    height="25px" class="me-2">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
                                                 <p class="mb-0">Design Fundamentals</p>
                                             </div>
 
 
                                             <div class="d-flex align-items-center mb-3">
-                                                <img src="assets/img/foursquare-check-in.png" alt="" width="25px"
-                                                    height="25px" class="me-2">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
                                                 <p class="mb-0">Design Fundamentals Lab</p>
                                             </div>
                                             <div class="d-flex align-items-center mb-3">
-                                                <img src="assets/img/foursquare-check-in.png" alt="" width="25px"
-                                                    height="25px" class="me-2">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
                                                 <p class="mb-0">Drawing & Visualization Techniques</p>
                                             </div>
                                             <div class="d-flex align-items-center mb-3">
-                                                <img src="assets/img/foursquare-check-in.png" alt="" width="25px"
-                                                    height="25px" class="me-2">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
                                                 <p class="mb-0">Drawing & Visualization Techniques Lab</p>
                                             </div>
                                             <div class="d-flex align-items-center mb-3">
-                                                <img src="assets/img/foursquare-check-in.png" alt="" width="25px"
-                                                    height="25px" class="me-2">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
                                                 <p class="mb-0">History of Art & Design</p>
                                             </div>
                                             <div class="d-flex align-items-center mb-3">
-                                                <img src="assets/img/foursquare-check-in.png" alt="" width="25px"
-                                                    height="25px" class="me-2">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
                                                 <p class="mb-0">Introduction to Digital Media</p>
                                             </div>
                                             <div class="d-flex align-items-center mb-3">
-                                                <img src="assets/img/foursquare-check-in.png" alt="" width="25px"
-                                                    height="25px" class="me-2">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
                                                 <p class="mb-0">Introduction to Digital Media Lab</p>
                                             </div>
 
                                         </div>
                                     </div>
-                                    <div class="col-lg-4 col-md-4 col-12">
+                                    <div class="col-lg-4 col-md-4 col-12" data-aos="fade-up" data-aos-duration="800"
+                                        data-aos-delay="100" data-aos-offset="100">
                                         <div class="course-img">
                                             <img src="assets/img/sem1.webp" alt="" class="img-fluid">
                                         </div>
@@ -672,200 +699,369 @@
 
                         <div class="tab-pane fade" id="pills-sem2" role="tabpanel" aria-labelledby="pills-sem2-tab">
                             <div class="row align-items-center">
-                                <div class="col-lg-2 col-md-2 col-1"></div>
-                                <div class="col-lg-4 col-md-4 col-12">
+                                <div class="col-lg-1 col-md-1 col-1"></div>
+                                <div class="col-lg-5 col-md-5 col-12" data-aos="fade-up" data-aos-duration="800"
+                                    data-aos-delay="100" data-aos-offset="100">
                                     <div class="course-card">
-                                        <ul>
-                                            <li>Principles of Animation</li>
-                                            <li>Principles of Animation Lab</li>
-                                            <li>Graphic Design & Visual Communication</li>
-                                            <li>Graphic Design & Visual Communication Lab</li>
-                                            <li>Photography & Cinematography Basics</li>
-                                            <li>Photography & Cinematography Basics Lab</li>
-                                            <li>2D Animation (Toon Boom / Adobe Animate)</li>
-                                            <li>2D Animation (Toon Boom / Adobe Animate) lab</li>
-                                        </ul>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Principles of Animation</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Principles of Animation Lab</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Graphic Design & Visual Communication</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Graphic Design & Visual Communication Lab</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Photography & Cinematography Basics</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Photography & Cinematography Basics Lab</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">2D Animation (Toon Boom / Adobe Animate)</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">2D Animation (Toon Boom / Adobe Animate) lab</p>
+                                        </div>
+
                                     </div>
                                 </div>
-                                <div class="col-lg-4 col-md-4 col-12">
+                                <div class="col-lg-4 col-md-4 col-12" data-aos="fade-up" data-aos-duration="800"
+                                    data-aos-delay="100" data-aos-offset="100">
                                     <div class="course-img">
-                                        <img src="assets/img/sem1.webp" alt="" class="img-fluid">
+                                        <img src="assets/img/camera.webp" alt="" class="img-fluid">
                                     </div>
                                 </div>
 
                                 <div class="col-lg-2 col-md-2 col-1"></div>
-
-
-
-
-
-
-
                             </div>
                         </div>
 
                         <div class="tab-pane fade" id="pills-sem3" role="tabpanel" aria-labelledby="pills-sem3-tab">
-                            <div class="row gy-4 course-row">
-                                <div class="col-lg-4">
+                            <div class="row align-items-center">
+                                <div class="col-lg-1 col-md-1 col-1"></div>
+                                <div class="col-lg-5">
                                     <div class="course-card">
-                                        <h5>Major Courses</h5>
-                                        <ul>
-                                            <li>3D Modeling & Texturing (Maya/Blender)</li>
-                                            <li>3D Modeling & Texturing (Maya/Blender) lab</li>
-                                            <li>Storyboarding & Concept Art</li>
-                                            <li>Storyboarding & Concept Art Lab</li>
-                                            <li>Film Language & Script Writing</li>
-                                            <li>Film Language & Script Writing Lab</li>
-                                            <li>Motion Graphics (After Effects)</li>
-                                            <li>Motion Graphics (After Effects) lab</li>
-                                        </ul>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">3D Modeling & Texturing (Maya/Blender)</p>
+                                        </div>
 
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">3D Modeling & Texturing (Maya/Blender) lab</p>
+                                        </div>
+
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Storyboarding & Concept Art</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Storyboarding & Concept Art Lab</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Film Language & Script Writing</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Film Language & Script Writing Lab</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Motion Graphics (After Effects)</p>
+                                        </div>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Motion Graphics (After Effects) Lab</p>
+                                        </div>
                                     </div>
                                 </div>
 
-
-
-
-
-
-
-
+                                <div class="col-lg-4 col-md-4 col-12">
+                                    <div class="course-img">
+                                        <img src="assets/img/sem3.webp" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-1"></div>
                             </div>
                         </div>
 
                         <div class="tab-pane fade" id="pills-sem4" role="tabpanel" aria-labelledby="pills-sem4-tab">
-                            <div class="row gy-4 course-row">
-                                <div class="col-lg-4">
+                            <div class="row align-items-center">
+                                <div class="col-lg-1 col-md-1 col-1"></div>
+                                <div class="col-lg-5 col-md-5 col-6">
                                     <div class="course-card">
-                                        <h5>Major Courses</h5>
-                                        <ul>
-                                            <li>3D Animation & Rigging</li>
-                                            <li>3D Animation & Rigging Lab</li>
-                                            <li>Lighting & Rendering Techniques</li>
-                                            <li>Lighting & Rendering Techniques Lab</li>
-                                            <li>Sound Design for Animation & Film</li>
-                                            <li>Sound Design for Animation & Film Lab</li>
-                                            <li>Visual Effects Fundamentals</li>
-                                            <li>Visual Effects Fundamentals Lab</li>
-                                        </ul>
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">3D Animation & Rigging</p>
+                                        </div>
 
+                                         <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">3D Animation & Rigging Lab</p>
+                                        </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Lighting & Rendering Techniques</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Lighting & Rendering Techniques Lab</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Sound Design for Animation & Film</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Sound Design for Animation & Film Lab</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Visual Effects Fundamentals</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Visual Effects Fundamentals Lab</p>
+                                            </div>
+                                     </div>
+                                </div>
+                              <div class="col-lg-4 col-md-4 col-12">
+                                    <div class="course-img">
+                                        <img src="assets/img/sem4.webp" alt="" class="img-fluid">
                                     </div>
                                 </div>
-
-
-
-
-
-
-
-
+                                <div class="col-lg-1 col-md-1 col-1"></div>
                             </div>
                         </div>
 
                         <div class="tab-pane fade" id="pills-sem5" role="tabpanel" aria-labelledby="pills-sem5-tab">
-                            <div class="row gy-4 course-row">
-                                <div class="col-lg-4">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-1 col-md-1 col-1"></div>
+                                <div class="col-lg-5 col-md-5 col-12">
                                     <div class="course-card">
-                                        <h5>Major Courses</h5>
-                                        <ul>
-                                            <li>Advanced Character Animation</li>
-                                            <li>Advanced Character Animation Lab</li>
-                                            <li>Simulation & Dynamics (Particles, Fluids, Hair, Cloth)</li>
-                                            <li>Simulation & Dynamics (Particles, Fluids, Hair, Cloth) Lab</li>
-                                            <li>Compositing Techniques (Nuke / After Effects)</li>
-                                            <li>Compositing Techniques (Nuke / After Effects) Lab</li>
-                                        </ul>
+                                          <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                            <p class="mb-0">Advanced Character Animation</p>
+                                        </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Advanced Character Animation Lab</p>
+                                            </div>
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Simulation & Dynamics (Particles, Fluids, Hair, Cloth)</p>
+                                                </div>
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Simulation & Dynamics (Particles, Fluids, Hair, Cloth) Lab</p>
+                                                </div>
+
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Compositing Techniques (Nuke / After Effects)</p>
+                                                </div>
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Compositing Techniques (Nuke / After Effects) Lab</p>
+                                                </div>
+
 
                                     </div>
                                 </div>
-
-
-
-
-
-
-
-                            </div>
+                                 <div class="col-lg-4 col-md-4 col-12">
+                                    <div class="course-img">
+                                        <img src="assets/img/sem5.webp" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-1"></div>
+                              </div>
                         </div>
 
                         <div class="tab-pane fade" id="pills-sem6" role="tabpanel" aria-labelledby="pills-sem6-tab">
-                            <div class="row gy-4 course-row">
-                                <div class="col-lg-4">
+                            <div class="row align-items-center">
+                                 <div class="col-lg-1 col-md-1 col-1"></div>
+                                <div class="col-lg-5 col-md-5 col-12">
                                     <div class="course-card">
-                                        <h5>Major Courses</h5>
-                                        <ul>
-                                            <li>Advanced VFX – CGI Integration</li>
-                                            <li>Advanced VFX – CGI Integration Lab</li>
-                                            <li>Digital Sculpting (ZBrush/Mudbox)</li>
-                                            <li>Digital Sculpting (ZBrush/Mudbox) Lab</li>
-                                            <li>Lighting for VFX & Advanced Rendering</li>
-                                            <li>Lighting for VFX & Advanced Rendering Lab</li>
-                                        </ul>
+
+                                         <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Advanced VFX – CGI Integration</p>
+                                                </div>
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Advanced VFX – CGI Integration Lab</p>
+                                                </div>
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Digital Sculpting (ZBrush/Mudbox)</p>
+                                                </div>
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Digital Sculpting (ZBrush/Mudbox) Lab</p>
+                                                </div>
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Lighting for VFX & Advanced Rendering</p>
+                                                </div>
+                                                <div class="d-flex align-items-center mb-3">
+                                                    <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                        height="20px" class="me-2">
+                                                    <p class="mb-0">Lighting for VFX & Advanced Rendering Lab</p>
+                                                </div>
                                     </div>
                                 </div>
-
-
-
-
-
-
-
-
-                            </div>
+                          <div class="col-lg-4 col-md-4 col-12">
+                                    <div class="course-img">
+                                        <img src="assets/img/sem6.webp" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-1"></div>
+                             </div>
                         </div>
 
                         <div class="tab-pane fade" id="pills-sem7" role="tabpanel" aria-labelledby="pills-sem7-tab">
-                            <div class="row gy-4 course-row">
-                                <div class="col-lg-4">
+                            <div class="row gy-4 align-items-center">
+                                <div class="col-lg-1 col-md-1 col-1"></div>
+                                <div class="col-lg-5 col-md-5 col-12">
                                     <div class="course-card">
-                                        <h5>Major Courses</h5>
-                                        <ul>
-                                            <li><b>HONs Degree</b></li>
-                                            <li>Production Pipeline Management</li>
-                                            <li>Production Pipeline Management Lab</li>
-                                            <li>Intellectual Property Rights & Media Law</li>
-                                            <li>Intellectual Property Rights & Media Law Lab</li>
-                                            <li>Design Entrepreneurship & Start-up Management</li>
-                                            <li>Design Entrepreneurship & Start-up Management Lab</li>
-                                        </ul>
+                                       <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                             <p class="mb-0"><b>HONs Degree</b></p>
+                                        </div>
+                                         <div class="d-flex align-items-center mb-3">
+                                            <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                height="20px" class="me-2">
+                                             <p class="mb-0">Production Pipeline Management</p>
+                                        </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Production Pipeline Management Lab</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Intellectual Property Rights & Media Law</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Intellectual Property Rights & Media Law Lab</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Design Entrepreneurship & Start-up Management</p>
+                                            </div>
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                                <p class="mb-0">Design Entrepreneurship & Start-up Management Lab</p>
+                                            </div>
+
                                     </div>
                                 </div>
 
-
-
-
-
-
-
+                              <div class="col-lg-4 col-md-4 col-12">
+                                    <div class="course-img">
+                                        <img src="assets/img/sem7.webp" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-1"></div>
                             </div>
                         </div>
 
                         <div class="tab-pane fade" id="pills-sem8" role="tabpanel" aria-labelledby="pills-sem8-tab">
-                            <div class="row gy-4 course-row">
-                                <div class="col-lg-3">
+                            <div class="row align-items-center">
+                                <div class="col-lg-1 col-md-1 col-1"></div>
+                                <div class="col-lg-5 col-md-5 col-12">
                                     <div class="course-card">
-                                        <h5>Major Courses</h5>
-                                        <ul>
-                                            <li><strong>Research Track</strong> - Research Dissertation / Design Thesis
-                                            </li>
-                                        </ul>
-                                        <ul>
-                                            <li><strong>Industrial Track</strong>- Capstone Project – Phase II- (Film /
-                                                Series / AR-VR / VFX Production)</li>
-                                        </ul>
-                                        <ul>
-                                            <li><strong>Industrial Track </strong>- Industrial Internship </li>
-                                        </ul>
+
+                                       <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                            <p class="mb-0"><strong>Research Track</strong> - Research Dissertation / Design Thesis</p>
+                                           </div>
+
+                                       <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+
+                                            <p class="mb-0"><strong>Industrial Track</strong>- Capstone Project – Phase II- (Film /
+                                                Series / AR-VR / VFX Production)</p>
+                                                </div>
+
+                                       <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/foursquare-check-in.png" alt="" width="20px"
+                                                    height="20px" class="me-2">
+                                            <p class="mb-0"><strong>Industrial Track </strong>- Industrial Internship </p>
+                                         </div>
                                     </div>
                                 </div>
-
+           <div class="col-lg-4 col-md-4 col-12">
+                                    <div class="course-img">
+                                        <img src="assets/img/sem8.webp" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                                <div class="col-lg-2 col-md-2 col-1"></div>
 
                             </div>
                         </div>
                     </div>
                     <div class="text-center vdf">
                         <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal">
-                            <span class="button-content">Apply for Free Counselling</span>
+                            <span class="button-content">Enrol Now</span>
                         </button>
                     </div>
                 </div>
@@ -897,7 +1093,48 @@
         </div>
     </section> -->
 
-    <section class="mb" id="partner">
+     <section class="cta mb" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100" data-aos-offset="100">
+        <div class="container">
+            <div class="cta-content">
+                <div class="row align-items-center">
+
+                   <div class="col-lg-10 col-md-10 co-12 order-lg-1 order-md-1 order-1">
+                        <div class="cta-contents p-4">
+                            <h2 class="text-white">B.Sc AI, Animation & VFX – Fees & Admission</h2>
+                            <p class="text-white">Take the next step towards a future in AI, Animation & VFX with our 4-year full-time programme. Designed for aspiring creators and innovators, this course offers industry-focused training at a competitive fee structure with flexible payment options. Enrol now and start building your creative career.</p>
+                           <div class="d-flex gap-2 flex-wrap">
+                              <button class="books" data-bs-toggle="modal" data-bs-target="#exampleModal"
+                                style="background-color: #faa61a; padding:12px;">
+                                <span class="button-content">Tution Fees Rs.75000/-Per Semester</span>
+                              </button>
+
+                              <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal"
+                                style="background-color: #faa61a;">
+                                <span class="button-content">Enrol Now</span>
+                              </button>
+                           </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-2 co-12 order-lg-2 order-md-2 order-2">
+
+                        <div class="admi-img">
+                            <img src="assets/img/admis.webp" alt="" class="img-fluid">
+                        </div>
+
+                            <!-- <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal"
+                                style="background-color: #faa61a; margin-top:280px">
+                                <span class="button-content">Enrol Now</span>
+                            </button> -->
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb" id="partner" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100"
+        data-aos-offset="100">
         <div class="container">
             <div class="text-center">
                 <h2>Industry <span class="prog">Partners</span> </h2>
@@ -943,18 +1180,19 @@
             </div>
             <div class="text-center">
                 <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal">
-                    <span class="button-content">Book A Free Counselling</span>
+                    <span class="button-content">Enrol Now</span>
                 </button>
             </div>
         </div>
     </section>
 
-    <section class="overflow-hidden mb" id="campus-facilities">
+    <section class="overflow-hidden mb" id="campus-facilities" data-aos="fade-out" data-aos-duration="800"
+        data-aos-delay="100" data-aos-offset="100">
         <div class="container">
 
             <div class="text-center mb-5">
                 <h2 class="fw-bold">
-                    Life @ <span class="prog">Mody</span>
+                    Life @ <span class="prog">Mody Institute</span> Of Science And Technology
                 </h2>
             </div>
 
@@ -1030,16 +1268,16 @@
         </div>
     </section>
 
-    <section class="cta mb">
+    <section class="cta mb" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100" data-aos-offset="100">
         <div class="container">
             <div class="cta-content">
                 <div class="row align-items-center">
-                    <div class="col-lg-4 col-md-4 co-12">
-                        <div class="admi-img d-lg-block d-none">
+                    <div class="col-lg-4 col-md-4 co-12 order-lg-1 order-md-1 order-2">
+                        <div class="admi-img">
                             <img src="assets/img/admi.webp" alt="" class="img-fluid">
                         </div>
                     </div>
-                    <div class="col-lg-8 col-md-8 co-12">
+                    <div class="col-lg-8 col-md-8 co-12 order-lg-2 order-md-2 order-1">
                         <div class="cta-contents">
                             <h2 class="text-white">Ready to Transform Your Future?</h2>
                             <p class="text-white"> Take the first step towards an exciting career in animation, VFX, and
@@ -1049,7 +1287,7 @@
                                 in the digital and entertainment world.</p>
                             <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal"
                                 style="background-color: #faa61a;">
-                                <span class="button-content">Book A Free Counselling</span>
+                                <span class="button-content">Enrol Now</span>
                             </button>
                         </div>
                     </div>
@@ -1089,7 +1327,7 @@
 
 
 
-    <section class="mb teste">
+    <section class="mb teste" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100" data-aos-offset="100">
         <div class="container">
             <h2 class="text-center">What Our <span class="prog">Students</span> Say</h2>
             <div class="owl-carousel owl-theme" data-owl-carousel='{
@@ -1170,7 +1408,7 @@
                         <span class="quote-left">“</span>
 
                         <p class="testimonial-text">
-                            "My time at Mody University, then known as MITS, was a journey of self-discovery,
+                            "My time at Mody Institute Of Science And Technology, then known as MITS, was a journey of self-discovery,
                             collaboration, and resilience. The programme strengthened my critical thinking and
                             leadership skills, fostered lifelong friendships, and instilled values I proudly carry
                             forward while wishing future MBA cohorts continued growth and success."
@@ -1189,7 +1427,7 @@
                         <span class="quote-left">“</span>
 
                         <p class="testimonial-text">
-                            "My time at Mody University, then known as MITS, was a journey of self-discovery,
+                            "My time at Mody Institute Of Science And Technology, then known as MITS, was a journey of self-discovery,
                             collaboration, and resilience. The programme strengthened my critical thinking and
                             leadership skills, fostered lifelong friendships, and instilled values I proudly carry
                             forward while wishing future MBA cohorts continued growth and success."
@@ -1208,7 +1446,7 @@
         </div>
     </section>
 
-    <section class="job mb">
+    <section class="job mb" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100" data-aos-offset="100">
         <div class="container">
             <h2 class="text-center">Career <span class="prog">Opportunities</span> in </h2>
             <div class="row">
@@ -1251,13 +1489,13 @@
             </div>
             <div class="text-center mt-4">
                 <button class="book" data-bs-toggle="modal" data-bs-target="#exampleModal">
-                    <span class="button-content">Let’s Plan Your Future</span>
+                    <span class="button-content">Enrol Now</span>
                 </button>
             </div>
         </div>
     </section>
 
-    <section class="faq mb">
+    <section class="faq mb" data-aos="fade-out" data-aos-duration="800" data-aos-delay="100" data-aos-offset="100">
         <div class="container">
 
             <div class="fre-box">
@@ -1265,22 +1503,22 @@
                     <div class="faq-box">
                         <div class="accordion" id="accordionExample">
                             <div class="row align-items-center">
-                                <div class="col-lg-6 col-md-6 col-12">
+                                <div class="col-lg-6 col-md-6 col-12 order-lg-1 order-md-1 order-2 fds">
                                     <h2>FAQ’s</h2>
                                     <div class="accordion-item">
                                         <h2 class="accordion-header">
                                             <button class="accordion-button collapsed" type="button"
                                                 data-bs-toggle="collapse" data-bs-target="#collapseone"
                                                 aria-expanded="false" aria-controls="collapseone">
-                                                1. What is the duration of the Animation & VFX with AI program?
+                                                1. What makes this course unique?
+
                                             </button>
                                         </h2>
 
                                         <div id="collapseone" class="accordion-collapse collapse"
                                             data-bs-parent="#accordionExample">
                                             <div class="accordion-body">
-                                                The program is a 4-year undergraduate degree covering animation, VFX,
-                                                filmmaking, and AI-powered design technologies.
+                                                The course combines both technology and creativity seamlessly, allowing you to bring your imagination to life using state-of-the-art technology such as AI and animation.
 
                                             </div>
                                         </div>
@@ -1290,14 +1528,15 @@
                                             <button class="accordion-button collapsed" type="button"
                                                 data-bs-toggle="collapse" data-bs-target="#collapseTwo"
                                                 aria-expanded="false" aria-controls="collapseTwo">
-                                                2. Do I need drawing or animation experience before joining?
+                                                2. Does it require any experience in animation or AI?
+
                                             </button>
                                         </h2>
                                         <div id="collapseTwo" class="accordion-collapse collapse"
                                             data-bs-parent="#accordionExample">
                                             <div class="accordion-body">
-                                                No prior experience is required. The program starts from fundamentals
-                                                and gradually advances to professional-level skills.
+                                               It does not, no matter if you are a complete novice or an avid learner, because the course will provide a gentle introduction and guide you to the advanced level.
+
 
                                             </div>
                                         </div>
@@ -1307,13 +1546,13 @@
                                             <button class="accordion-button collapsed" type="button"
                                                 data-bs-toggle="collapse" data-bs-target="#collapseThree"
                                                 aria-expanded="false" aria-controls="collapseThree">
-                                                3. Is this course suitable for science or commerce students?</button>
+                                                3. What career paths are available after completing this program?</button>
                                         </h2>
                                         <div id="collapseThree" class="accordion-collapse collapse"
                                             data-bs-parent="#accordionExample">
                                             <div class="accordion-body">
-                                                Yes, students from any stream (Science, Commerce, or Arts) can enroll.
-                                                Applicants must have at least 45% marks.
+                                               After graduation, you could become an animator, visual effects artist, AI content producer, or game developer, where you could apply your skills and creativity.
+
 
                                             </div>
                                         </div>
@@ -1323,15 +1562,16 @@
                                             <button class="accordion-button collapsed" type="button"
                                                 data-bs-toggle="collapse" data-bs-target="#collapseFour"
                                                 aria-expanded="false" aria-controls="collapseFour">
-                                                4. How is AI integrated into the course?
+                                                4. Am I going to receive any hands-on experience?
+
 
                                             </button>
                                         </h2>
                                         <div id="collapseFour" class="accordion-collapse collapse"
                                             data-bs-parent="#accordionExample">
                                             <div class="accordion-body">
-                                                The program teaches AI-assisted animation, visual effects automation,
-                                                digital content creation, and modern production workflows.
+                                                Absolutely. The course is entirely based on practical experience and project-based assignments.
+
                                             </div>
                                         </div>
                                     </div>
@@ -1340,15 +1580,16 @@
                                             <button class="accordion-button collapsed" type="button"
                                                 data-bs-toggle="collapse" data-bs-target="#collapseFive"
                                                 aria-expanded="false" aria-controls="collapseFour">
-                                                5. What career options are available after completing this degree?
+                                                5. Why do we learn about AI in conjunction with animation or visual effects?
+
 
                                             </button>
                                         </h2>
                                         <div id="collapseFive" class="accordion-collapse collapse"
                                             data-bs-parent="#accordionExample">
                                             <div class="accordion-body">
-                                                You can work as Animator, VFX Artist, Motion Graphics Designer, AR/VR
-                                                Designer, Multimedia Designer, or Technical Director.
+                                                AI allows you to make the process of creating animations and visual effects smarter, faster, and more innovative.
+
                                             </div>
                                         </div>
                                     </div>
@@ -1357,44 +1598,43 @@
                                             <button class="accordion-button collapsed" type="button"
                                                 data-bs-toggle="collapse" data-bs-target="#collapsesix"
                                                 aria-expanded="false" aria-controls="collapseFour">
-                                                6. Which industries hire Animation & VFX graduates?
+                                                6. Is this course suitable for creative learners?
+
 
                                             </button>
                                         </h2>
                                         <div id="collapsesix" class="accordion-collapse collapse"
                                             data-bs-parent="#accordionExample">
                                             <div class="accordion-body">
-                                                Graduates work in Animation Studios, OTT Platforms, Gaming Companies,
-                                                Advertising Agencies, and Film/VFX Production Houses.
+                                                Without a doubt, if you love visuals, storytelling, and technology, this course is for you!
+
                                             </div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="col-lg-1 col-md-1 col-12"></div>
-                                <div class="col-lg-5 col-md-5 col-12">
-                                    <div class="hero-form-wrapper  id=" apply">
-                                        <form class="admission-form enquiryForm">
-                                            <div class="form-header">
-                                                <h2>Admission Open
-                                                    <script>document.write(new Date().getFullYear())</script>
-                                                </h2>
-                                                <p>Register now to secure your seat!</p>
-                                            </div>
-                                            <div class="form-group">
-                                                <input type="text" id="name" name="name" placeholder="Full Name *"
-                                                    required>
-                                            </div>
-                                            <div class="form-group">
-                                                <input type="email" id="email" name="email"
-                                                    placeholder="Email Address *" required>
-                                            </div>
-                                            <div class="form-group">
-                                                <input type="text" id="phone" name="phone" placeholder="Mobile Number *"
-                                                    maxlength="10" pattern="[6-9]{1}[0-9]{9}"
-                                                    oninput="this.value = this.value.replace(/[^0-9]/g, '')"
-                                                    autocomplete="off" required>
-                                            </div>
-                                            <!-- <div class="form-group">
+                                <div class="col-lg-5 col-md-5 col-12 order-lg-2 order-md-2 order-1">
+                                    <div class="hero-form-wrapper top-form" data-aos="fade-up" data-aos-duration="800"
+                        data-aos-delay="2000" data-aos-offset="100">
+                        <form class="admission-form enquiryForm" autocomplete="off">
+                            <div class="form-header">
+                                <h2>Admission Open
+                                    <script>document.write(new Date().getFullYear())</script>
+                                </h2>
+                                <p>Register now to secure your seat!</p>
+                            </div>
+                            <div class="form-group">
+                                <input type="text"  name="name" placeholder="Full Name *" required autocomplete="one-time-code">
+                            </div>
+                            <div class="form-group">
+                                <input type="email"  name="email" placeholder="Email Address *" required autocomplete="one-time-code">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" name="phone" placeholder="Mobile Number *" maxlength="10"
+                                    pattern="[6-9]{1}[0-9]{9}" oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                                    autocomplete="off" required>
+                            </div>
+                            <!-- <div class="form-group">
                                 <select id="course" name="course" required>
                                     <option value="" disabled selected>Select Specialization *</option>
                                     <option value="bdes-gdav">B.Des (GDAV) - Graphic Design, Animation, VFX with AI
@@ -1403,19 +1643,31 @@
                                     <option value="bsc-mjmt">B.Sc - Multimedia Journalism & Media Tech with AI</option>
                                 </select>
                             </div> -->
-                                            <div class="form-group">
-                                                <input type="text" name="course"
-                                                    value="B. Des in Animation & VFX with AI" id="course" readonly>
-                                            </div>
-                                            <div class="form-group">
-                                                <input type="text" id="city" name="city" placeholder="City *" required>
-                                            </div>
-                                            <button type="submit" class="btn btn-submit">Submit Application <i
-                                                    class="fas fa-arrow-right"></i></button>
-                                            <p class="form-footer">By submitting, you agree to our terms and conditions.
-                                            </p>
-                                        </form>
-                                    </div>
+                            <div class="form-group">
+                                <input type="hidden" name="course" value="B.Sc AI Animation & VFX"
+                                    readonly>
+                            </div>
+                            <div class="form-group">
+                                <input type="text"  name="city" placeholder="City *" required autocomplete="one-time-code">
+                            </div>
+                            <div class="form-group">
+                                    <select class="form-select form-select-sm" aria-label="Small select example"
+                                         name="qualification"  autocomplete="one-time-code" required>
+                                        <option value="" selected disabled class="high">Highest qualification</option>
+                                        <option value="12th Passout in 2026" class="high">12th Passout in 2026</option>
+                                        <option value="Pursuing Graduation" class="high">Pursuing Graduation</option>
+                                    </select>
+                                </div>
+                                <div class="form-group"
+                                          autocomplete="one-time-code">
+
+                                    <textarea class="form-control" name="message"  required id="exampleFormControlTextarea1" placeholder="Message (if any)" rows="2" autocomplete="one-time-code"></textarea>
+                                </div>
+                            <button type="submit" class="btn btn-submit">Submit<i
+                                    class="fas fa-arrow-right"></i></button>
+
+                        </form>
+                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1427,8 +1679,8 @@
 
     <section class="copy">
         ©
-        <script>document.write(new Date().getFullYear())</script> Mody University. All Rights Reserved.
-        | <A href="https://www.modyuniversity.ac.in/privacy-policy/" style="color:#fff;">Privacy Policy</A> 
+        <script>document.write(new Date().getFullYear())</script> Mody Institute Of Science And Technology. All Rights Reserved.
+        | <A href="https://www.modyuniversity.ac.in/privacy-policy/" style="color:#fff;">Privacy Policy</A>
     </section>
 
     <section class="sticky-icon d-lg-block d-none">
@@ -1446,7 +1698,7 @@
             <img src="assets/img/whatsapp.png" alt="" width="25px">
         </a>
         <a href="#contact-us-form" class="footer-btn contact-us" data-bs-toggle="modal" data-bs-target="#exampleModal">
-            Enquire Now
+            Enrol Now
         </a>
         <a href="tel:+1234567890" class="footer-btn phone">
             <img src="assets/img/phone.png" alt="" width="25px">
@@ -1461,7 +1713,7 @@
             <div class="modal-content">
                 <div class="modal-body">
                     <div class="hero-form-wrapper">
-                        <form class="admission-form enquiryForm">
+                        <form class="admission-form enquiryForm" autocomplete="off">
                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                             <div class="form-header">
                                 <h2>Admission Open
@@ -1470,18 +1722,15 @@
                                 <p>Register now to secure your seat!</p>
                             </div>
                             <div class="form-group">
-                                <input type="text" id="name" name="name" placeholder="Full Name *" required>
+                                <input type="text"  name="name" placeholder="Full Name *" required autocomplete="one-time-code">
                             </div>
                             <div class="form-group">
-                                <input type="email" id="email" name="email" placeholder="Email Address *" required>
+                                <input type="email"  name="email" placeholder="Email Address *" required autocomplete="one-time-code">
                             </div>
                             <div class="form-group">
-                                <input type="text" id="phone" name="phone" placeholder="Mobile Number *" maxlength="10"
+                                <input type="text" name="phone" placeholder="Mobile Number *" maxlength="10"
                                     pattern="[6-9]{1}[0-9]{9}" oninput="this.value = this.value.replace(/[^0-9]/g, '')"
                                     autocomplete="off" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="text" name="course" value="B.Sc AI Animation & VFX" id="course" readonly>
                             </div>
                             <!-- <div class="form-group">
                                 <select id="course" name="course" required>
@@ -1493,11 +1742,28 @@
                                 </select>
                             </div> -->
                             <div class="form-group">
-                                <input type="text" id="city" name="city" placeholder="City *" required>
+                                <input type="hidden" name="course" value="B.Sc AI Animation & VFX"
+                                    readonly>
                             </div>
-                            <button type="submit" class="btn btn-submit">Submit Application <i
+                            <div class="form-group">
+                                <input type="text"  name="city" placeholder="City *" required autocomplete="one-time-code">
+                            </div>
+                            <div class="form-group">
+                                    <select class="form-select form-select-sm" aria-label="Small select example"
+                                         name="qualification"  autocomplete="one-time-code" required>
+                                        <option value="" selected disabled class="high">Highest qualification</option>
+                                        <option value="12th Passout in 2026" class="high">12th Passout in 2026</option>
+                                        <option value="Pursuing Graduation" class="high">Pursuing Graduation</option>
+                                    </select>
+                                </div>
+                                <div class="form-group"
+                                          autocomplete="one-time-code">
+
+                                    <textarea class="form-control" name="message"  required id="exampleFormControlTextarea1" placeholder="Message (if any)" rows="2" autocomplete="one-time-code"></textarea>
+                                </div>
+                            <button type="submit" class="btn btn-submit">Submit<i
                                     class="fas fa-arrow-right"></i></button>
-                            <p class="form-footer">By submitting, you agree to our terms and conditions.</p>
+
                         </form>
                     </div>
                 </div>
@@ -1510,6 +1776,11 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/api.js"></script>
     <script src="assets/js/main.js"></script>
+
+    <script>
+        AOS.init();
+
+    </script>
 
 </body>
 

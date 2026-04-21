@@ -33,7 +33,7 @@ h1
     background-color: #faa61a;
     color: #fff;
     padding: 2px 10px;
-   
+
 }
 a {
     text-decoration: none;
@@ -63,6 +63,12 @@ a {
 .course-card ul li{
     padding-bottom: 10px;
 }
+.course-img img{
+    border-radius: 8px;
+}
+.course-card{
+    padding-right: 20px;
+}
 /* .course-card h5{
     font-size: 20px;
     margin-bottom: 30px;
@@ -73,7 +79,7 @@ a {
     border-radius: 8px;
 } */
 .secong{
-    background: linear-gradient(135deg, #000 0%, #000 100%), url(../img/bba-bnner.webp) left center / cover no-repeat; 
+    background: linear-gradient(135deg, #000 0%, #000 100%), url(../img/bba-bnner.webp) left center / cover no-repeat;
 }
 .hero-container {
     position: relative;
@@ -119,17 +125,17 @@ a {
 }
 
 .hero-title .highlight {
-    
+
        color: #faa61a;
 
     text-shadow: 0 2px 10px rgba(182, 49, 54, 0.2);
 }
 .admi-img {
-    margin-top: -80px;
+    margin-top: -72px;
 }
-.admi-img img {
-    transform: rotate(-20deg);
-}
+/*.admi-img img {*/
+/*    transform: rotate(-20deg);*/
+/*}*/
 .hero-bg {
     position: absolute;
     top: 0;
@@ -274,7 +280,8 @@ a {
 .btn-submit:hover {
     background: var(--tnu-red-hover);
     box-shadow: 0 6px 20px var(--accent-glow);
-    color:#fff;
+    color:#245839;
+    border:1px solid #245839;
 }
 
 .form-footer {
@@ -703,6 +710,9 @@ h2 {
 /* .job-imh:hover{
     box-shadow: 0 15px 35px rgba(0,0,0,0.18);
 } */
+.hitectop {
+    margin-top: 50px;
+}
 .anim {
     position: absolute;
     bottom: 5%;
@@ -725,32 +735,72 @@ h2 {
 .stat-box:hover {
     transform: translateY(-8px);
 }
+.custom-list {
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 20px;
+    margin-bottom:30px;
+}
 
+.custom-list li {
+    width: 20%; /* desktop: 4 in one row */
+    color: #fff;
+    list-style-type: disc;
+}
+
+.custom-list li::marker {
+    color: #faa61a; /* bullet color */
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .custom-list li {
+        width: 50%; /* mobile: 2 per row */
+    }
+}
 .icons-box {
-    width: 80px;
-    height: 80px;
+    width: 100px;
+    height: 100px;
     background: #f9a825;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0 auto 15px;
-    font-size: 32px;
-    color: #fff;
     position: relative;
+    z-index: 1;
 }
 
+/* Ring */
 .icons-box::after {
     content: '';
     position: absolute;
-    width: 90px;
-    height: 90px;
+    width: 100%;
+    height: 100%;
     border: 2px solid #fff;
     border-radius: 50%;
-    top: -5px;
-    left: -5px;
-    opacity: 0.5;
+    top: 0;
+    left: 0;
+    opacity: 0.6;
+    animation: pulseRing 1.5s infinite;
 }
+
+/* Glow Animation */
+@keyframes pulseRing {
+    0% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+    70% {
+        transform: scale(1.3);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1.3);
+        opacity: 0;
+    }
+}
+
 
 .stat-box h2 {
     font-size: 42px;
@@ -783,7 +833,7 @@ h2 {
     margin-bottom: 30px;
     padding: 20px;
     border-radius: 10px;
-    
+
     transition: all 0.35s ease;
 }
 
@@ -995,10 +1045,14 @@ padding: 0px;
     border-radius: 8px;
 }
 .cta-content{
-    background-color: #245839;
-    padding: 40px 20px;
+    background: #30734B;
+background: linear-gradient(83deg, rgba(48, 115, 75, 1) 0%, rgba(4, 39, 18, 1) 50%);
+    padding: 30px 20px 0px 0px;
     border-radius: 8px;
     margin-top: 120px;
+}
+.cta-contents{
+    padding-bottom:30px;
 }
 @media(max-width:767px) {
 .sticky-icon {
@@ -1029,7 +1083,7 @@ padding: 0px;
         justify-content: center;
         gap: 5px;
         transition: background-color .3s, transform .2s;
-       
+
     }
         .footer-btn.whatsapp, .sticky-contact:hover, .whatsapp, .footer-btn.phone, .footer-btn.contact-us {
         background: #245839;
@@ -1066,7 +1120,7 @@ padding: 0px;
         margin-top: 40px;
     }
 
-    
+
 
     .abt-text {
         margin-top: 20px;
@@ -1153,31 +1207,31 @@ padding: 0px;
     h2 {
         font-size: 26px;
     }
-    
+
 .tab-slider .owl-nav .owl-next span {
     width: 20px !important;
     height: 20px;
    right: -7px;
-   top: 8%;  
-   font-size: 12px; 
+   top: 25%;
+   font-size: 12px;
 }
 .tab-slider .owl-nav .owl-prev span {
     width: 20px !important;
     height: 20px;
     left: -8px;
-   top: 8%;
-   font-size: 12px; 
+   top: 25%;
+   font-size: 12px;
 }
 #pills-tab .owl-item {
     width: auto !important;
 }
 .hero-title .highlight {
 padding: 0px;
- margin-right: 0px;  
+ margin-right: 0px;
 }
-.top-form{
-    margin-top: 30px;
-}
+/*.top-form{*/
+/*    margin-top: 30px;*/
+/*}*/
 .copy {
  margin-bottom: 50px;
   background-color: #faa61a;
@@ -1201,4 +1255,42 @@ height: 96%;
 .form-header h2 {
     font-size: 20px;
 }
+    .nav-pills {
+        position: sticky;
+        top: 7.10%;
+        background-color: #cef8ce24;
+        padding: 10px 10px 0px;
+        height:50px;
+    }
+.logo{
+    width:110px;
 }
+.cta-content {
+    background-color: #245839;
+    padding: 30px 20px 0px 30px;
+
+}
+.admi-img {
+     margin-top: 0px;
+}
+.fds{
+    margin-top:30px;
+}
+}
+
+/* bsc ai animation */
+
+.books{
+    border-radius: 9px;
+    border: none;
+    color: white;
+    font-weight: 600;
+}
+
+
+/* .books:hover{
+      background: white;
+      border: #000;
+      color:black;
+      transition: 0.3s ease-in;
+} */
